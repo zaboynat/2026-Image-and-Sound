@@ -3,3 +3,12 @@ __pycache__/
 .DS_Store
 # Jupyter AI chat transcripts: personal, not part of the course.
 *.chat
+
+# Feed workshop (lessons/08_lecture): students' own feeds are private, and the
+# unpacked sample and cached results are rebuilt by the notebook.
+lessons/08_lecture/data/my-feed/
+lessons/08_lecture/data/my-feed.zip
+lessons/08_lecture/data/sample/
+lessons/08_lecture/cache/
+lessons/08_lecture/audio/
+lessons/08_lecture/my-feed-portrait.png
